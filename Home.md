@@ -22,6 +22,8 @@ Horizontal rules:
 
 **NOTE:** Higher priority features are at the top of this list.
 
+***
+
 * The list of students is hard-coded into the application.
 * The teacher can track the time each student is speaking in a discussion with a single tap.
 * The teacher is provided with visual feedback (colour) indicating whether conversation remains balanced.
